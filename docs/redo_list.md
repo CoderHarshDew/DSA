@@ -18,4 +18,4 @@ Problems involving hint or solution need to be solved again after:
 |       1        | LeetCode |           Two Sum            |  Yes  |  Yes   |   No    |                   Needed hint to even begin                    |  1   |        
 |      383       | LeetCode |         Ransom Note          |  Yes  |   No   |   No    | Used hint to solve and later looked at better ways to solve it |  2   |
 |       49       | LeetCode |        Group Anagrams        |  Yes  |   No   |   No    |                       Used hint to solve                       |  2   |
-|      138       | LeetCode | Product of Array Except Self |  No   |   No   |   No    |                          Needed Hint                           |  3   |
+|      238       | LeetCode | Product of Array Except Self |  No   |   No   |   No    |                          Needed Hint                           |  3   |
