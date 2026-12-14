@@ -69,7 +69,7 @@ downwards (toward lower frequencies) until k elements have been picked.
 
 # Week 3 
 
-I solved only 5 problems today: 219, 205, 36, 128 and 238
+I solved only 5 problems this week: 219, 205, 36, 128 and 238
 
 I solved problem 219 three times. 
 1: 
