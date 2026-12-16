@@ -45,10 +45,10 @@ Example: `412-FizzBuzz.py`
 
 ## Categories Covered
 
-- [ ] Basic Programming
-- [ ] Arrays
-- [ ] Strings
-- [ ] Hashing
+- [x] Basic Programming
+- [x] Arrays
+- [x] Strings
+- [x] Hashing
 - [ ] Two Pointers
 - [ ] Sliding Window
 - [ ] Binary Search
@@ -66,11 +66,11 @@ Example: `412-FizzBuzz.py`
 
 ## Approaches Learned
 
-- [ ] Brute Force
+- [x] Brute Force
 - [ ] Two Pointers
 - [ ] Sliding Window
 - [ ] Binary Search
-- [ ] Hashing / Frequency Counting
+- [x] Hashing / Frequency Counting
 - [ ] Sorting-Based Approaches
 - [ ] Divide and Conquer
 - [ ] DFS / BFS
