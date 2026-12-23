@@ -124,3 +124,71 @@ The next problem is 238 which took 1 hour and 3 minutes, again because I was stu
 - it by right product (which is product of all elements in right) which gives the  desired value
 
 However, I attempted one problem and could not ultimately solve it, and looked at the solution in frustration. It was 283. I tried it for 2 days before, looked at hints, still failed and eventually gave up.
+
+---
+
+# Week 4
+
+Problems Solved: 283, 125, 27, 26, 167, 11, 15
+Timings: 05:32, 27:17, 04:03, 54:54, 17:11, 54:09, 01:15:06
+
+To redo_list: 283, 26, 11, 15
+
+Approach for 283:
+- use two pointers, the first one stores location of first zero (which needs to be swapped)
+- The second one traverses the array
+- When the second one finds a non-zero element, swap elements at both pointers
+- However, if both pointers point to same number, skip, if the number is non-zero, increase both pointers, one manually one by loop
+
+Approach for 125: 
+- Approach first remove all non-alnum character
+- use two pointers to traverse the array from both direction (front and back)
+- compare each character in lowercase, if mismatch found not palindrome
+- you perform operations on the  magnitude of n when removing non-alnum characters
+- and traverse with pointer comparison until half point of the array
+- so time complexity is O(n), space complexity is O(n) if you store the non-alnum string separately
+- This one took longer because I spent 10 minutes configuring my IDE to not autocomplete the code
+
+Approach for 27:
+- Approach, use two pointers, first stores location of first element == val
+- the second traverses the array
+- when second finds an element != val, swap them
+- when both pointer point at same number and it is not val, increment first pointer
+- at each swap (or when both pointer same and != val) increment counter k
+
+Approach for 26:
+- approach, use two pointers, one points at index before which only distinct numbers stay
+- the other traverses the array
+- use a third variable to store the last correct number
+- now every time you see a new unique (behind whom is a different element) which is larger than last correct number
+- move it to index before which every distinct number exists, increment distinctBefore pointer
+- and set lastCorrectNum to this new unique number
+- we use lastCorrectNum so that we don't accidentally consider a duplicate number as unique
+- The loop runs only once so its O(n) time and solution uses fixed number of variables so O(1) space
+
+Approach for 167:
+- Approach use two pointers to traverse the array from both ends
+- from the front, calculate  the difference of current number  and target
+- decrease the rear traverse pointer by one until the current number from back becomes less than
+- the difference of current front number and target
+- when a number matching the difference is found return their 1 based index
+
+Approach for 11: 
+- approach using two pointers traverse the array from  both direction, moving the pointer
+- with smaller height inwards towards the center.
+- at each step calculate the area and store the max as mArea
+- return mArea at the end
+
+Approach for 15:
+- Approach, sort the array so we know where which kind of (greater and smaller) numbers will be
+- fix a number at index i (after skipping its duplicates)
+- traverse the  array using two pointers one from array rear and other from i+1 th  index
+- calculate total, if it's less than -nums[i] move pointer j (the  one initialized as i+1) up
+- if total is greater than -nums[i] move pointer k (rear pointer) inwards.
+- doing so means adding a greater number if total is smaller and adding a smaller number if its
+- greater
+- when an exact match is found add it to solution and then skip all duplicates of nums[j] and
+- nums[k]
+
+Additional Hints:
+- For most two pointer problems, I knew the general idea, that I need to use two pointer to traverse the array, changing each when specific conditions are met. However, I could just not implement it, that took me a while, you could say, I knew the theory but not the application, as such I had to look at hints and even solutions, most of what the hints told me were already in my brain. 
