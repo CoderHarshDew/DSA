@@ -192,3 +192,57 @@ Approach for 15:
 
 Additional Hints:
 - For most two pointer problems, I knew the general idea, that I need to use two pointer to traverse the array, changing each when specific conditions are met. However, I could just not implement it, that took me a while, you could say, I knew the theory but not the application, as such I had to look at hints and even solutions, most of what the hints told me were already in my brain. 
+
+---
+
+# Week 5:
+
+Problems Solved: 121, 643, 3, 567, 424
+Time Taken: : 28:07, 05:19, 29:56, 01:02:00, 52:07
+To Redo List: 424
+
+Approach for 121:
+- Approach: keep record of the lowest price you have seen so far, moving forward from its corresponding index
+- calculate profit for each index and set the maximum profit as mProfit
+- if a price below lowest_price is encountered, change the lowest price
+
+Approach for 643:
+- Approach, first calculate the total of first k elements and store its average
+- then, loop through the array, subtract the first element in the subarray from total and adding the next element to it
+- at each step, divide total by k, and store the maximum
+
+Approach for 3:
+- Approach:
+- loop through the array keeping two hash tables:
+- 1. with character  to index mapping
+- 2. with index to character mapping
+- also maintain a pointer to starting  point of current substring
+- at each step check if curr character is in hast table 1, if it is
+- remove all elements upto the current character from both hash tables and set substring start pointer
+- to last index where curr character was seen + 1
+- two hash tables are used one for O(1) character lookup, and other for corresponding index lookup
+- so that all character upto previous index of curr duplicate character can be removed in O(1) time
+
+Approach for 567:
+- Approach
+- make 2 hash tables, first is a frequency mapping of characters of s1 and the other is its copy
+- now loop through the array, at each step:
+- if current substring (sliding window) is smaller in length than s1, just add element and skip to next iteration
+- else remove first element in substring and current character to it
+- whenever you add an element to substring, subtract its frequency by 1
+- whenever you remove an element from substring, increment its frequency by 1
+- finally at each step check if all frequencies in hash table 2 are zero, if yes return true
+- if at any step you come across a character that's not in the hash table (hence not  in s1)
+- reset the hash table (by copying first hash table) and empty the substring ( = list())
+
+Approach for 424:
+- Approach
+- Use a sliding window and hash table
+- two pointers j and i point to start and end of the string, i keeps moving via for the loop
+- at each step check if a given window is valid, its valid if window size - mFreq <= k
+- window size is given by i - j + 1
+- if its invalid, decrement frequency of element at index j and move j up by one1
+- at each step take the maximum of ans and window size (after confirming its valid)
+- return ans
+
+This went to redo list as I could not figure out how to define the window size.
